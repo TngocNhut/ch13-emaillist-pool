@@ -1,0 +1,10 @@
+target/
+*.war
+*.class
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+mk.txt
