@@ -1,0 +1,169 @@
+:root {
+    --text: #1e293b;
+    --heading: #0f766e;
+    --accent: #15803d;
+    --accent-hover: #166534;
+    --border: #475569;
+    --border-light: #cbd5e1;
+    --muted-bg: #f1f5f9;
+    --focus: #2563eb;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--text);
+    background-color: #ffffff;
+    margin: 1.5em 2.5em;
+}
+
+.container {
+    max-width: 52em;
+}
+
+h1 {
+    font-size: 1.6em;
+    color: var(--heading);
+    margin: 0 0 0.6em;
+}
+
+p {
+    margin: 0.8em 0;
+}
+
+a {
+    color: #1d4ed8;
+}
+
+a:visited {
+    color: #6d28d9;
+}
+
+label {
+    float: left;
+    width: 7em;
+    font-weight: bold;
+    margin-bottom: 0.5em;
+}
+
+label.inline {
+    float: none;
+    width: auto;
+}
+
+.pad_top {
+    padding-top: 0.25em;
+}
+
+input[type="text"],
+input[type="email"] {
+    width: 15em;
+    max-width: 100%;
+    margin-left: 0.5em;
+    margin-bottom: 0.5em;
+    padding: 4px 6px;
+    font-size: 15px;
+    border: 1px solid var(--border);
+    border-radius: 3px;
+}
+
+textarea {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 14px;
+    width: 38em;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 6px 8px;
+    margin-bottom: 0.5em;
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    resize: vertical;
+}
+
+span {
+    display: inline-block;
+    margin-left: 0.5em;
+    margin-bottom: 0.5em;
+}
+
+br {
+    clear: both;
+}
+
+.margin_left {
+    margin-left: 0.5em;
+}
+
+input[type="submit"] {
+    background-color: var(--accent);
+    color: #ffffff;
+    border: 1px solid var(--accent);
+    border-radius: 3px;
+    padding: 6px 14px;
+    font-size: 15px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: var(--accent-hover);
+}
+
+:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+}
+
+.table-wrapper {
+    overflow: auto;
+    max-inline-size: 100%;
+    max-block-size: min(500px, 70vh);
+}
+
+table {
+    border-collapse: collapse;
+    border: 1px solid var(--border);
+    min-width: 38em;
+    margin: 0.5em 0 1em;
+}
+
+thead th {
+    position: sticky;
+    inset-block-start: 0;
+    background-color: var(--muted-bg);
+}
+
+th, td {
+    border: 1px solid var(--border-light);
+    text-align: left;
+    padding: 0.4em 0.6em;
+}
+
+th {
+    font-weight: bold;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+.nav-link {
+    margin-top: 1.5em;
+}
+
+@media (max-width: 600px) {
+    body {
+        margin: 1em;
+    }
+
+    label {
+        float: none;
+        display: block;
+    }
+
+    input[type="text"],
+    input[type="email"] {
+        margin-left: 0;
+    }
+}
